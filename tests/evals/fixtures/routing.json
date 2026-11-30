@@ -136,5 +136,23 @@
     "prompt": "My agent got a 403 querying an OpenSearch Serverless collection it found in the Glue Data Catalog. Which policy is blocking it?",
     "expected_skill": "querying-opensearch-catalog-assets",
     "rationale": "Access denial while reading a catalog asset"
+  },
+  {
+    "id": "routing-vector-sizing-01",
+    "prompt": "How many shards and data nodes do I need for 200 million 1024-dimension vectors?",
+    "expected_skill": "vector-search-sizing",
+    "rationale": "Shard and node sizing for a vector workload"
+  },
+  {
+    "id": "routing-vector-sizing-02",
+    "prompt": "Which EC2 instance type should I use for my k-NN index, and would 16x compression make the cluster smaller?",
+    "expected_skill": "vector-search-sizing",
+    "rationale": "Instance type and compression trade-off for k-NN"
+  },
+  {
+    "id": "routing-vector-sizing-03",
+    "prompt": "The k-NN circuit breaker keeps tripping on my OpenSearch cluster. Can you check what is using the memory?",
+    "expected_skill": "vector-search-sizing",
+    "rationale": "k-NN memory tuning on a running cluster"
   }
 ]
