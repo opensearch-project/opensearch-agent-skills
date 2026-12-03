@@ -16,6 +16,7 @@ Skills are organized in a tree — install the whole collection or pick individu
 | **Cloud** | [aws-setup](skills/opensearch-skills/cloud/aws-setup/) | Deploy to Amazon OpenSearch Service or Serverless |
 | **Cloud** | [managed-ingestion-service](skills/opensearch-skills/cloud/managed-ingestion-service/) | Ingest chunks at scale via OSIS pipelines with ASE |
 | **Cloud** | [aiven-setup](skills/opensearch-skills/cloud/aiven-setup/) | Deploy to Aiven for OpenSearch (managed, multi-cloud) |
+| **Vector search** | [vector-search-sizing](skills/opensearch-skills/vector-search/vector-search-sizing/) | Size and tune k-NN clusters by memory — shards, nodes, instance types, compression |
 
 > More skills coming soon — contributions welcome! See [DEVELOPER_GUIDE.md](DEVELOPER_GUIDE.md).
 
@@ -36,6 +37,7 @@ npx skills add opensearch-project/opensearch-agent-skills@trace-analytics --full
 npx skills add opensearch-project/opensearch-agent-skills@aws-setup --full-depth
 npx skills add opensearch-project/opensearch-agent-skills@managed-ingestion-service --full-depth
 npx skills add opensearch-project/opensearch-agent-skills@aiven-setup --full-depth
+npx skills add opensearch-project/opensearch-agent-skills@vector-search-sizing --full-depth
 ```
 
 ### Install options
@@ -126,6 +128,12 @@ skills/
         aiven-01-provision.md         # Provision the managed service
         aiven-02-deploy-search.md     # Deploy the search configuration
         reference.md
+    vector-search/                    # Category: Vector search
+      SKILL.md
+      vector-search-sizing/           # k-NN memory sizing & tuning
+        SKILL.md
+        scripts/                      # size_cluster.py, inspect_cluster.py
+        references/                   # Memory model, mappings, node sizes, checks
 tests/                                # pytest test suite
 ```
 
