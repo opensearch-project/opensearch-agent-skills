@@ -16,6 +16,7 @@ Skills are organized in a tree — install the whole collection or pick individu
 | **Cloud** | [aws-setup](skills/opensearch-skills/cloud/aws-setup/) | Deploy to Amazon OpenSearch Service or Serverless |
 | **Cloud** | [managed-ingestion-service](skills/opensearch-skills/cloud/managed-ingestion-service/) | Ingest chunks at scale via OSIS pipelines with ASE |
 | **Cloud** | [aiven-setup](skills/opensearch-skills/cloud/aiven-setup/) | Deploy to Aiven for OpenSearch (managed, multi-cloud) |
+| **Operations** | [cluster-best-practices](skills/opensearch-skills/operations/cluster-best-practices/) | Score a cluster against best practices — replicas, ISM and retention, templates, shard sizes — then report, notify or fix |
 
 > More skills coming soon — contributions welcome! See [DEVELOPER_GUIDE.md](DEVELOPER_GUIDE.md).
 
@@ -36,6 +37,7 @@ npx skills add opensearch-project/opensearch-agent-skills@trace-analytics --full
 npx skills add opensearch-project/opensearch-agent-skills@aws-setup --full-depth
 npx skills add opensearch-project/opensearch-agent-skills@managed-ingestion-service --full-depth
 npx skills add opensearch-project/opensearch-agent-skills@aiven-setup --full-depth
+npx skills add opensearch-project/opensearch-agent-skills@cluster-best-practices --full-depth
 ```
 
 ### Install options
@@ -126,6 +128,12 @@ skills/
         aiven-01-provision.md         # Provision the managed service
         aiven-02-deploy-search.md     # Deploy the search configuration
         reference.md
+    operations/                       # Category: Operations
+      SKILL.md
+      cluster-best-practices/         # Best-practice audit, notify and approved fixes
+        SKILL.md
+        scripts/check.py              # Standard-library CLI
+        references/example-report.md
 tests/                                # pytest test suite
 ```
 
