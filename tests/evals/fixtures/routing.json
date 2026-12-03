@@ -136,5 +136,23 @@
     "prompt": "My agent got a 403 querying an OpenSearch Serverless collection it found in the Glue Data Catalog. Which policy is blocking it?",
     "expected_skill": "querying-opensearch-catalog-assets",
     "rationale": "Access denial while reading a catalog asset"
+  },
+  {
+    "id": "routing-operations-01",
+    "prompt": "Can you audit my OpenSearch cluster and tell me what is misconfigured?",
+    "expected_skill": "cluster-best-practices",
+    "rationale": "Cluster audit against best practices"
+  },
+  {
+    "id": "routing-operations-02",
+    "prompt": "Which of my indices have no replicas or no retention policy?",
+    "expected_skill": "cluster-best-practices",
+    "rationale": "Replica and retention coverage checks"
+  },
+  {
+    "id": "routing-operations-03",
+    "prompt": "Post a weekly best-practices score for our cluster to our Slack webhook",
+    "expected_skill": "cluster-best-practices",
+    "rationale": "Best-practice findings sent to a channel"
   }
 ]
